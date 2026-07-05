@@ -1,0 +1,9 @@
+{
+  "name": "test-astro",
+  "dependencies": {
+    "astro": "latest"
+  },
+  "scripts": {
+    "build": "astro build"
+  }
+}
